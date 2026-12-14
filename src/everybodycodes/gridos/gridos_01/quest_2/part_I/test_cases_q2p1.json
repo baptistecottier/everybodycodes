@@ -1,902 +1,1511 @@
-[
-    {
-        "case": 1,
-        "input": [
-            "ABBAABBA"
-        ],
-        "expected": [
-            "@@@"
-        ]
-    },
-    {
-        "case": 2,
-        "input": [
-            "AAABBBBA"
-        ],
-        "expected": [
-            "@@@@@"
-        ]
-    },
-    {
-        "case": 3,
-        "input": [
-            "ABABABBA"
-        ],
-        "expected": [
-            "@"
-        ]
-    },
-    {
-        "case": 4,
-        "input": [
-            "ABA"
-        ],
-        "expected": [
-            ""
-        ]
-    },
-    {
-        "case": 5,
-        "input": [
-            "BBA"
-        ],
-        "expected": [
-            "@"
-        ]
-    },
-    {
-        "case": 6,
-        "input": [
-            "ABABBBBA"
-        ],
-        "expected": [
-            "@@@"
-        ]
-    },
-    {
-        "case": 7,
-        "input": [
-            "BBBABBABA"
-        ],
-        "expected": [
-            "@@@"
-        ]
-    },
-    {
-        "case": 8,
-        "input": [
-            "ABABABAABA"
-        ],
-        "expected": [
-            "@"
-        ]
-    },
-    {
-        "case": 9,
-        "input": [
-            "BBAABBAABBA"
-        ],
-        "expected": [
-            "@@@@@"
-        ]
-    },
-    {
-        "case": 10,
-        "input": [
-            "ABBABBABBBBA"
-        ],
-        "expected": [
-            "@@@@@"
-        ]
-    },
-    {
-        "case": 11,
-        "input": [
-            "BABBBABABBABA"
-        ],
-        "expected": [
-            "@@@"
-        ]
-    },
-    {
-        "case": 12,
-        "input": [
-            "AABBAAABBAAABA"
-        ],
-        "expected": [
-            "@@@@@@@"
-        ]
-    },
-    {
-        "case": 13,
-        "input": [
-            "BBAAAABABABBBBA"
-        ],
-        "expected": [
-            "@@@@@@@"
-        ]
-    },
-    {
-        "case": 14,
-        "input": [
-            "AABBBBBABBBBABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 15,
-        "input": [
-            "BABBAAABBAAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@"
-        ]
-    },
-    {
-        "case": 16,
-        "input": [
-            "AABBBABABABBABBBBA"
-        ],
-        "expected": [
-            "@@@@@@@"
-        ]
-    },
-    {
-        "case": 17,
-        "input": [
-            "BBBBABBABBABBAABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 18,
-        "input": [
-            "AAAAABBABABABABABABA"
-        ],
-        "expected": [
-            "@@@@@"
-        ]
-    },
-    {
-        "case": 19,
-        "input": [
-            "BAABABBBABABBABAAABBA"
-        ],
-        "expected": [
-            "@@@@@@@"
-        ]
-    },
-    {
-        "case": 20,
-        "input": [
-            "ABBBBAABAAABABAABABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 21,
-        "input": [
-            "BAAABABAAABBABBABBBABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 22,
-        "input": [
-            "AAAABAABBABAAAABABBAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 23,
-        "input": [
-            "BBBAAABABBAABBBBBABBABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 24,
-        "input": [
-            "AAABAAAAABBBBBBBBAABBABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 25,
-        "input": [
-            "BAAABBABABBABBABAAABBAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 26,
-        "input": [
-            "ABAABAABBBBAABBAAABAABBBBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 27,
-        "input": [
-            "BAABAABAAAABABBAAABBAABAAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 28,
-        "input": [
-            "ABABBBBBAAABBBAAAABBBABABAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 29,
-        "input": [
-            "BBABBBBBBBBAABAABBABBAAABABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 30,
-        "input": [
-            "AABABBAABBBBAABAAAAAABABAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 31,
-        "input": [
-            "BBBBAABAABBAAAAAAAABBABABBBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 32,
-        "input": [
-            "AAABABBABBBABBABAAAAABAAABBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 33,
-        "input": [
-            "BAAABAABABABAABBAAAAAABBAABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 34,
-        "input": [
-            "AAABABBAAAABAABBBBABAAAAAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 35,
-        "input": [
-            "BABBBBBBABBAABBBBABBBBAABAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 36,
-        "input": [
-            "ABAAABBABAAABABAAAAABBABAABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 37,
-        "input": [
-            "BBAABABAABABBBBAAABBBAAAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 38,
-        "input": [
-            "AABBBBBBBBBBAAABBBBABBBBBBABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 39,
-        "input": [
-            "BBBBAAAABBAAAAABAABABBABAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 40,
-        "input": [
-            "AAAAABABABAABBAAAABBBBAAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 41,
-        "input": [
-            "BAABAAAAAAABABBBBBBBBBBBAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 42,
-        "input": [
-            "ABBBBABAABBAAABBBABABBAABBBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 43,
-        "input": [
-            "BBABBAABAABAAABABBABBBBABBBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 44,
-        "input": [
-            "ABAABABBABABBAAAAABBBABAAABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 45,
-        "input": [
-            "BBAABAABBAAABBBBAABAABBBABABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 46,
-        "input": [
-            "AABAAAAABBBABAAABBBABAABBBBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 47,
-        "input": [
-            "BABABABAAABAABAAAABBAAAABBAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 48,
-        "input": [
-            "AAABBAAAABAABABBBABABABAABBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 49,
-        "input": [
-            "BBBABBABAAAABBAAABBABBBBAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 50,
-        "input": [
-            "ABABBAABBBBBAABBBABBBBBBBBBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 51,
-        "input": [
-            "BABABABABBABBAABBABAABABBBBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 52,
-        "input": [
-            "ABBABBBBAABBAABBBAABAABAABABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 53,
-        "input": [
-            "BABABBBBBBBAAAABBAABBAAAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 54,
-        "input": [
-            "ABAAAABABBAAAABBABBBABBBAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 55,
-        "input": [
-            "BAABBBBBABBABBBABABBAABABABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 56,
-        "input": [
-            "AABAABBBBBAABBBBBBABBAAABBAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 57,
-        "input": [
-            "BBBABBBABBAABBBABBBBABABAABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 58,
-        "input": [
-            "ABABABBAAABBAAABBBBBBBABBBBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 59,
-        "input": [
-            "BBBBBABBBAABBBABABAABAAAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 60,
-        "input": [
-            "AABABBBBAABBAABBBABAABBBAABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 61,
-        "input": [
-            "BBAAAAABBBBBAAAABABBABBBBABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 62,
-        "input": [
-            "AAABBAAAABBBBBABABBBABAAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 63,
-        "input": [
-            "BBBBAAABBAAAABBABAAABBAABAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 64,
-        "input": [
-            "ABAABBAAABAAABBABABAABAAABBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 65,
-        "input": [
-            "BBBAAAABAABAABBAABAAAABAABBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 66,
-        "input": [
-            "AABBBBABAAAABBAAAAABABAAAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 67,
-        "input": [
-            "BABAABBABBAABBABBBBABBAAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 68,
-        "input": [
-            "AABABBABBBBBBAAABAAAABBBBABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 69,
-        "input": [
-            "BABBABABBAABAABBAAABBBAABABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 70,
-        "input": [
-            "ABAABBBAABAABBBAABABABBAABBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 71,
-        "input": [
-            "BABBBBABABABABABBABABABBAAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@"
-        ]
-    },
-    {
-        "case": 72,
-        "input": [
-            "ABBABBBBAABBBAABABABAAABBABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 73,
-        "input": [
-            "BAAAAABAAABABAAAAABABAABBBABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 74,
-        "input": [
-            "AAAAAABBBABBABBAAABAABABBABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 75,
-        "input": [
-            "BABBBAAAABBABAAAABABABABBAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 76,
-        "input": [
-            "ABAABAAABABABAAABBAABAAABBBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 77,
-        "input": [
-            "BBBABAAABBABBBBBABAAAAAABAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 78,
-        "input": [
-            "AAABAAABAAAABABABBABABABABABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 79,
-        "input": [
-            "BBAAABAABABBAAABBBBABABABBAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 80,
-        "input": [
-            "AABBBAAABABBBABBBBABAAAAAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 81,
-        "input": [
-            "BBBAABAABAAAABBABBBABABBBBAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 82,
-        "input": [
-            "ABBBBABBABBBBABABABBAAAAAABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 83,
-        "input": [
-            "BABBBBABABAAABABAAABABBAABAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 84,
-        "input": [
-            "ABBAABBBBAAAABBAAABBBABBAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 85,
-        "input": [
-            "BAABABBBAABBAABABAABBBABAABABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 86,
-        "input": [
-            "AAABBBBABBABABAAABBABABBABBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 87,
-        "input": [
-            "BABABAABBAAAABABBABABABBBBBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 88,
-        "input": [
-            "ABBABBABBBBAAAAABBBABABAAAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 89,
-        "input": [
-            "BAAABAABABBAABBBAABBAAAABABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 90,
-        "input": [
-            "ABAABABBAAABBBAAAABABABAABBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 91,
-        "input": [
-            "BAAAAABBABABBBBABABABABBBBAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 92,
-        "input": [
-            "ABAAABABBBBBABAABAABABBABABBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 93,
-        "input": [
-            "BAAAABBBAABAABBBBAAAABABBBAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 94,
-        "input": [
-            "ABABAAAABABBAAAABAABAAABAAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 95,
-        "input": [
-            "BABBBABBBBBABABBBAABABABBBAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 96,
-        "input": [
-            "AABBBABBBBBABBABBBBBBBABBAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 97,
-        "input": [
-            "BABBABBABBBBBABBABBBBBBBAAABBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 98,
-        "input": [
-            "ABBBABAAAAABBAAABBABABBABBBABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 99,
-        "input": [
-            "AAAAAAAAAAAAAAAAAAAAAAAAAAAABA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@@@@@@@@@@@"
-        ]
-    },
-    {
-        "case": 100,
-        "input": [
-            "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBA"
-        ],
-        "expected": [
-            "@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
-        ]
+{
+  "limits": {
+    "heads": 10,
+    "states": 1000,
+    "rules": 10000,
+    "steps": 1000000,
+    "bytes": 1000000
+  },
+  "cases": [
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 5,
+          "y": 0
+        }
+      },
+      "data": "ABBAAB",
+      "validate": "TEXT",
+      "expected": "@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 5,
+          "y": 0
+        }
+      },
+      "data": "AAABBB",
+      "validate": "TEXT",
+      "expected": "@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 5,
+          "y": 0
+        }
+      },
+      "data": "ABABAB",
+      "validate": "TEXT",
+      "expected": ""
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "data": "A",
+      "validate": "TEXT",
+      "expected": ""
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "data": "B",
+      "validate": "TEXT",
+      "expected": ""
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 5,
+          "y": 0
+        }
+      },
+      "data": "ABABBB",
+      "validate": "TEXT",
+      "expected": "@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 6,
+          "y": 0
+        }
+      },
+      "data": "BBBABBA",
+      "validate": "TEXT",
+      "expected": "@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 7,
+          "y": 0
+        }
+      },
+      "data": "ABABABAA",
+      "validate": "TEXT",
+      "expected": "@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 8,
+          "y": 0
+        }
+      },
+      "data": "BBAABBAAB",
+      "validate": "TEXT",
+      "expected": "@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 9,
+          "y": 0
+        }
+      },
+      "data": "ABBABBABBB",
+      "validate": "TEXT",
+      "expected": "@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 10,
+          "y": 0
+        }
+      },
+      "data": "BABBBABABBA",
+      "validate": "TEXT",
+      "expected": "@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 11,
+          "y": 0
+        }
+      },
+      "data": "AABBAAABBAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 12,
+          "y": 0
+        }
+      },
+      "data": "BBAAAABABABBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 13,
+          "y": 0
+        }
+      },
+      "data": "AABBBBBABBBBAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 14,
+          "y": 0
+        }
+      },
+      "data": "BABBAAABBAAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 15,
+          "y": 0
+        }
+      },
+      "data": "AABBBABABABBABBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 16,
+          "y": 0
+        }
+      },
+      "data": "BBBBABBABBABBAABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 17,
+          "y": 0
+        }
+      },
+      "data": "AAAAABBABABABABABA",
+      "validate": "TEXT",
+      "expected": "@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 18,
+          "y": 0
+        }
+      },
+      "data": "BAABABBBABABBABAAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 19,
+          "y": 0
+        }
+      },
+      "data": "ABBBBAABAAABABAABABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 20,
+          "y": 0
+        }
+      },
+      "data": "BAAABABAAABBABBABBBAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 21,
+          "y": 0
+        }
+      },
+      "data": "AAAABAABBABAAAABABBAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 22,
+          "y": 0
+        }
+      },
+      "data": "BBBAAABABBAABBBBBABBABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 23,
+          "y": 0
+        }
+      },
+      "data": "AAABAAAAABBBBBBBBAABBABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 24,
+          "y": 0
+        }
+      },
+      "data": "BAAABBABABBABBABAAABBAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 25,
+          "y": 0
+        }
+      },
+      "data": "ABAABAABBBBAABBAAABAABBBBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 26,
+          "y": 0
+        }
+      },
+      "data": "BAABAABAAAABABBAAABBAABAAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABABBBBBAAABBBAAAABBBABABAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBABBBBBBBBAABAABBABBAAABABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABABBAABBBBAABAAAAAABABAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBBAABAABBAAAAAAAABBABABBBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAABABBABBBABBABAAAAABAAABBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAAABAABABABAABBAAAAAABBAABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAABABBAAAABAABBBBABAAAAAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABBBBBBABBAABBBBABBBBAABAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAAABBABAAABABAAAAABBABAABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBAABABAABABBBBAAABBBAAAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABBBBBBBBBBAAABBBBABBBBBBAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBBAAAABBAAAAABAABABBABAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAAAABABABAABBAAAABBBBAAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAABAAAAAAABABBBBBBBBBBBAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABBBBABAABBAAABBBABABBAABBBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBABBAABAABAAABABBABBBBABBBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAABABBABABBAAAAABBBABAAABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBAABAABBAAABBBBAABAABBBABAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABAAAAABBBABAAABBBABAABBBBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABABABAAABAABAAAABBAAAABBAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAABBAAAABAABABBBABABABAABBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBABBABAAAABBAAABBABBBBAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABABBAABBBBBAABBBABBBBBBBBBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABABABABBABBAABBABAABABBBBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABBABBBBAABBAABBBAABAABAABAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABABBBBBBBAAAABBAABBAAAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAAAABABBAAAABBABBBABBBAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAABBBBBABBABBBABABBAABABABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABAABBBBBAABBBBBBABBAAABBAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBABBBABBAABBBABBBBABABAABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABABABBAAABBAAABBBBBBBABBBBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBBBABBBAABBBABABAABAAAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABABBBBAABBAABBBABAABBBAABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBAAAAABBBBBAAAABABBABBBBABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAABBAAAABBBBBABABBBABAAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBBAAABBAAAABBABAAABBAABAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAABBAAABAAABBABABAABAAABBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBAAAABAABAABBAABAAAABAABBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABBBBABAAAABBAAAAABABAAAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABAABBABBAABBABBBBABBAAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABABBABBBBBBAAABAAAABBBBABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABBABABBAABAABBAAABBBAABABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAABBBAABAABBBAABABABBAABBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABBBBABABABABABBABABABBAAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABBABBBBAABBBAABABABAAABBABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAAAAABAAABABAAAAABABAABBBAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAAAAABBBABBABBAAABAABABBABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABBBAAAABBABAAAABABABABBAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAABAAABABABAAABBAABAAABBBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBABAAABBABBBBBABAAAAAABAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAABAAABAAAABABABBABABABABAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBAAABAABABBAAABBBBABABABBAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABBBAAABABBBABBBBABAAAAAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBAABAABAAAABBABBBABABBBBAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABBBBABBABBBBABABABBAAAAAABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABBBBABABAAABABAAABABBAABAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABBAABBBBAAAABBAAABBBABBAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAABABBBAABBAABABAABBBABAABA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAABBBBABBABABAAABBABABBABBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABABAABBAAAABABBABABABBBBBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABBABBABBBBAAAAABBBABABAAAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAAABAABABBAABBBAABBAAAABABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAABABBAAABBBAAAABABABAABBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAAAAABBABABBBBABABABABBBBAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABAAABABBBBBABAABAABABBABABB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BAAAABBBAABAABBBBAAAABABBBAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABABAAAABABBAAAABAABAAABAAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABBBABBBBBABABBBAABABABBBAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AABBBABBBBBABBABBBBBBBABBAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BABBABBABBBBBABBABBBBBBBAAAB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "ABBBABAAAAABBAAABBABABBABBBA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+    },
+    {
+      "startPoints": {
+        "A": {
+          "x": 0,
+          "y": 0
+        },
+        "B": {
+          "x": 27,
+          "y": 0
+        }
+      },
+      "data": "BBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+      "validate": "TEXT",
+      "expected": "@@@@@@@@@@@@@@@@@@@@@@@@@@@"
     }
-]
+  ]
+}
