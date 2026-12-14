@@ -12,14 +12,9 @@
 | [Story 3](src/everybodycodes/stories/story_03/README.md) | Melody Made of Code | `███` | 9/9 |
 | [Story 2](src/everybodycodes/stories/story_02/README.md) | The Entertainment Hub | `▓██` | 9/9 |
 | [Story 1](src/everybodycodes/stories/story_01/README.md) | Echoes of Enigmatus | `███` | 9/9 |
+| [GridOS 2](src/everybodycodes/gridos/README.md) | GridOS Tournament | `█    ` | 3/15 |
+| [GridOS 1](src/everybodycodes/gridos/README.md) | GridOS Tournament | `█████` | 15/15 |
 | **Total** | | `█` 46 `▓` 3 `▒` 15 `░` 3 ` ` 5 | **180/216** |
 
-<sub>`█` solved in under 5 s &emsp; `▓` solved in under 5 min &emsp; `▒` two parts only &emsp; `░` one part only &emsp; ` ` not solved<br>1 result(s) measured on uncommitted code, marked † on the event pages<br>Python 3.13.14 · Apple M3 · 27 November 2026</sub>
+<sub>`█` solved in under 5 s &emsp; `▓` solved in under 5 min &emsp; `▒` two parts only &emsp; `░` one part only &emsp; ` ` not solved<br>1 result(s) measured on uncommitted code, marked † on the event pages<br>GridOS: `█` three parts written, not timed; not counted in the total<br>Python 3.13.14 · Apple M3 · 27 November 2026</sub>
 <!-- scoreboard:end -->
-
-## GridOS
-
-| # | Title | Quests | Detailed scores |
-| --: | :-- | :-- | :-- |
-| 1 | [GridOS Tournament](./src/everybodycodes/gridos/gridos_01/) | 5/5 | [GridOS](./src/everybodycodes/gridos/README.md) |
-| 2 | [GridOS Tournament](./src/everybodycodes/gridos/gridos_02/) | 1/5 | [GridOS](./src/everybodycodes/gridos/README.md) |

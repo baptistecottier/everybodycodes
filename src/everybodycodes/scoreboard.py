@@ -4,8 +4,9 @@
 Render the scoreboards from src/everybodycodes/benchmarks.json (written by
 benchmark.py): the global one, between the scoreboard markers of README.md, and
 one detailed page per event (events/year_YYYY/README.md) and per story
-(stories/story_NN/README.md). A result measured on code that differs from the
-last commit is marked †, so the published scoreboard never hides it.
+(stories/story_NN/README.md). GridOS tournaments get a row of the global
+scoreboard from their rules files. A result measured on code that differs
+from the last commit is marked †, so the published scoreboard never hides it.
 
     uv run src/everybodycodes/scoreboard.py
 """
@@ -20,6 +21,8 @@ PACKAGE = Path(__file__).resolve().parent
 ROOT = PACKAGE.parent.parent
 RESULTS = PACKAGE / "benchmarks.json"
 README = ROOT / "README.md"
+GRIDOS = PACKAGE / "gridos"
+GRIDOS_QUESTS = 5
 MARKERS = ("<!-- scoreboard:start -->", "<!-- scoreboard:end -->")
 
 FAST = 5  # seconds
@@ -132,6 +135,35 @@ def events(results: dict) -> list[tuple[str, int]]:
     ]
 
 
+def gridos_tournaments() -> list[int]:
+    """Every GridOS tournament with a folder, the latest first."""
+    return sorted(
+        (int(path.name[-2:]) for path in GRIDOS.glob("gridos_[0-9][0-9]")),
+        reverse=True,
+    )
+
+
+def gridos_summary(tournament: int) -> dict:
+    """
+    Parts written and state of every quest of a GridOS tournament: a part
+    counts as written when its heads file is not empty. GridOS rules are
+    scored by the site, not timed here, so three parts give 'fast'.
+    """
+    states, written = [], 0
+    for quest in range(1, GRIDOS_QUESTS + 1):
+        folder_path = GRIDOS / f"gridos_{tournament:02}" / f"quest_{quest}"
+        rules = [
+            folder_path / f"part_{roman}" / f"q{quest}p{part}_heads.rules"
+            for part, roman in enumerate(("I", "II", "III"), 1)
+        ]
+        parts = sum(
+            path.is_file() and path.stat().st_size > 0 for path in rules
+        )
+        written += parts
+        states.append(("unsolved", "one", "two", "fast")[parts])
+    return {"stars": written, "max": 3 * GRIDOS_QUESTS, "states": states}
+
+
 # ===========================================================================
 # Uncommitted code
 # ===========================================================================
@@ -240,6 +272,13 @@ def homepage(results: dict, flagged: set) -> str:
         )
         for key in ("stars", "max", "states"):
             total[key] += s[key]
+    for tournament in gridos_tournaments():
+        s = gridos_summary(tournament)
+        lines.append(
+            f"| [GridOS {tournament}](src/everybodycodes/gridos/README.md) "
+            f"| GridOS Tournament | {strip(s['states'])} "
+            f"| {s['stars']}/{s['max']} |"
+        )
     counts = " ".join(
         f"{symbol(s)} {total['states'].count(s)}" for s in STATES
     )
@@ -254,6 +293,10 @@ def homepage(results: dict, flagged: set) -> str:
             f"{len(flagged)} result(s) measured on uncommitted code, "
             "marked † on the event pages"
         )
+    notes.append(
+        f"GridOS: {symbol('fast')} three parts written, not timed; "
+        "not counted in the total"
+    )
     notes.append(environment(results["meta"]))
     return "\n".join(
         [
