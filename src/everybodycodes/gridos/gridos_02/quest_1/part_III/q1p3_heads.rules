@@ -1,32 +1,22 @@
-HEADS AADD
-START ###* START *..* DDUS
-START *..* MATCH *..* UUDS
-MATCH *..* MATCH *##* SUDS
-MATCH #__* MATCH @*** RSSS
-MATCH ___* TRANS **** LSSS
-TRANS !__* TRANS **** DSSS
-TRANS ___* MEET  -*-* LSRS
-MEET  ___* MEET  -*-* LSRS
-MEET  -_-* STEP  -*-* RSLS
-STEP  -_-* FILL  -*** USSS
-FILL  !_!* FILL  @_** USSS
-FILL  __-* LEFT  __-* SSLS
-LEFT __-* LEFT __-* SSLS
-LEFT ___* CLEAN ___* SSRS
-CLEAN __-* CLEAN ___* SSRS
-CLEAN ___* BACK ___* SSSS
+HEADS AA
 
-BACK ___! BACK **** DDUS
-BACK !!_! BACK **** RSLS
-BACK !!!! BACK **** RSSS
-BACK _!!! MOVE_Y **** LSSS
-
-
-MOVE_Y !!!! MOVE_N @@@@ LRLR
-MOVE_N !!!! MOVE_Y **** DDUU
-MOVE_N #_#_ MOVE_Y **** DSUS
-MOVE_N _#_# MOVE_Y **** SDSU
-MOVE_N ____ STOP **** UUDD
-MOVE_Y #_#_ MOVE_N @_@_ LSLS
-MOVE_Y _#_# MOVE_N _@_@ SRSR
-MOVE_Y ____ STOP  **** SSSS
+START ## HALF ## SD
+HALF ## START ## DD
+START #_ HALF @_ RR
+HALF #_ HALF2 @_ RS
+HALF2 #_ HALF @_ RR
+HALF2 __ START ** SU
+START _! START _@ SU
+START __ TOP __ LD
+TOP !! TOP ** UL
+TOP _! TOP ** SL
+TOP __ TDIAG ** DR
+TDIAG !! HTDIAG @@ LR
+HTDIAG !! TDIAG ** DD
+HTDIAG __ STOP ** DD
+TDIAG __ BOTTM ** UU
+BOTTM !! BOTTM ** RL
+BOTTM __ BDIAG ** LR
+BDIAG !! HBDIAG @@ LR
+HBDIAG !! BDIAG ** UU
+BDIAG __ STOP ** SS
