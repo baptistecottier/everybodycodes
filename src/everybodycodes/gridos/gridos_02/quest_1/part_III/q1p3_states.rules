@@ -1,13 +1,13 @@
-HEADS AAAAAC
+HEADS AAAAACA
 
-START ####** HALF ####** SDSRSS
-HALF ####** START ####** DDRRSS
-START *_##** HALF @*##** RSSRSS
-HALF *_##** START @*##** RSRRSS
-HALF !_!_** HALF @_@_** RSDSSS
-HALF !___** HALF @___** RSSSSS
-HALF ____** DIAGS ****** SUSLSS
-DIAGS *!*!!! HDIAG *@*@@@ SRSLRL
-HDIAG *!*!!! DIAGS ****** SUSDDU
-DIAGS ______ STOP ****** SSSSSS
-HDIAG ______ STOP ****** SSSSSS
+START ####**# START ####**# SSSSSSU
+START ####**_ START ####**0 SDSRSSS
+START ####**0 START ####**_ DDRRSSS
+START *_##**_ START @*##**0 RSSRSSS
+START *_##**0 START @*##**_ RSRRSSS
+START !_!_**0 START @_@_**0 RSDSSSS
+START !___**0 START @___**0 RSSSSSS
+START ____!!0 START ******1 SUSLSSS
+START *!*!!!1 START *@*@@@2 SRSLRLS
+START *!*!!!2 START ******1 SUSDDUS
+START ______* STOP ******_ SSSSSSS
