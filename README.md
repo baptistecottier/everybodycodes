@@ -22,6 +22,7 @@
 | # | Title | Quests | Detailed scores |
 | --: | :-- | :-- | :-- |
 | 1 | [GridOS Tournament](./src/everybodycodes/gridos/gridos_01/) | 5/5 | [GridOS](./src/everybodycodes/gridos/README.md) |
+| 2 | [GridOS Tournament](./src/everybodycodes/gridos/gridos_02/) | 1/5 | [GridOS](./src/everybodycodes/gridos/README.md) |
 
 ## Benchmark
 
