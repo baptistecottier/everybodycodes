@@ -1,0 +1,9 @@
+HEADS AAAA
+
+START #### HALF #### SDSR
+HALF #### START #### DDRR
+START *_## HALF @*## RSSR
+HALF *_## START @*## RSRR
+HALF !_!_ HALF @_@_ RSDS
+HALF !___ HALF @___ RSSS
+HALF ____ STOP **** SSSS

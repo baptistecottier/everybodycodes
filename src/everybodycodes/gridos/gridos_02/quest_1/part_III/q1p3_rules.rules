@@ -1,0 +1,13 @@
+HEADS AAAAAC
+
+START ####** HALF ####** SDSRSS
+HALF ####** START ####** DDRRSS
+START *_##** HALF @*##** RSSRSS
+HALF *_##** START @*##** RSRRSS
+HALF !_!_** HALF @_@_** RSDSSS
+HALF !___** HALF @___** RSSSSS
+HALF ____** DIAGS ****** SUSLSS
+DIAGS *!*!!! HDIAG *@*@@@ SRSLRL
+HDIAG *!*!!! DIAGS ****** SUSDDU
+DIAGS ______ STOP ****** SSSSSS
+HDIAG ______ STOP ****** SSSSSS

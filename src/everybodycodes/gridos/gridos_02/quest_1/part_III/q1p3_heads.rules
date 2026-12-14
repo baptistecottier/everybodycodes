@@ -1,0 +1,32 @@
+HEADS AADD
+START ###* START *..* DDUS
+START *..* MATCH *..* UUDS
+MATCH *..* MATCH *##* SUDS
+MATCH #__* MATCH @*** RSSS
+MATCH ___* TRANS **** LSSS
+TRANS !__* TRANS **** DSSS
+TRANS ___* MEET  -*-* LSRS
+MEET  ___* MEET  -*-* LSRS
+MEET  -_-* STEP  -*-* RSLS
+STEP  -_-* FILL  -*** USSS
+FILL  !_!* FILL  @_** USSS
+FILL  __-* LEFT  __-* SSLS
+LEFT __-* LEFT __-* SSLS
+LEFT ___* CLEAN ___* SSRS
+CLEAN __-* CLEAN ___* SSRS
+CLEAN ___* BACK ___* SSSS
+
+BACK ___! BACK **** DDUS
+BACK !!_! BACK **** RSLS
+BACK !!!! BACK **** RSSS
+BACK _!!! MOVE_Y **** LSSS
+
+
+MOVE_Y !!!! MOVE_N @@@@ LRLR
+MOVE_N !!!! MOVE_Y **** DDUU
+MOVE_N #_#_ MOVE_Y **** DSUS
+MOVE_N _#_# MOVE_Y **** SDSU
+MOVE_N ____ STOP **** UUDD
+MOVE_Y #_#_ MOVE_N @_@_ LSLS
+MOVE_Y _#_# MOVE_N _@_@ SRSR
+MOVE_Y ____ STOP  **** SSSS
