@@ -23,19 +23,3 @@
 | --: | :-- | :-- | :-- |
 | 1 | [GridOS Tournament](./src/everybodycodes/gridos/gridos_01/) | 5/5 | [GridOS](./src/everybodycodes/gridos/README.md) |
 | 2 | [GridOS Tournament](./src/everybodycodes/gridos/gridos_02/) | 1/5 | [GridOS](./src/everybodycodes/gridos/README.md) |
-
-## Benchmark
-
-```bash
-uv run src/everybodycodes/benchmark.py                    # every event and story
-uv run src/everybodycodes/benchmark.py 2024 story3        # some events and stories
-uv run src/everybodycodes/benchmark.py 2025 --quests 1-5  # some quests
-uv run src/everybodycodes/benchmark.py --changed          # only what changed since its last run
-uv run src/everybodycodes/benchmark.py --render           # redraw from benchmarks.json
-```
-
-Each quest runs on the personal input in its own process with a 5 minute timeout; the
-time covers preprocessing and solving the three parts. Answers are checked against the
-ones Puzzle Submitter recorded as correct, completed by the inputs JSON files. Results
-are stored in `src/everybodycodes/benchmarks.json`, from which `scoreboard.py` writes
-the scoreboard above and one page per event and story.
